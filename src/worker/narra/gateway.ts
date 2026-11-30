@@ -21,7 +21,7 @@ import { credentialFor } from '../connect';
 import { getIssue } from '../issues';
 import type { Env } from '../types';
 
-export const AI5_AGENT_ID = 'agt_agq66pewgf2ovmibamfujrwdqi';
+export const AI5_AGENT_ID = 'agt_agrcyibgh52u5fmfao44wz37wm';
 export const AI5_MATRIX_ID = '@agent-3add8bb6:matrix.netmind.chat';
 
 const DEFAULT_SITE_URL = 'https://app.manyfold.ai/ai-news';

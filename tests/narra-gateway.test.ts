@@ -413,7 +413,7 @@ describe('manyfold-ai-news Narra Gateway', () => {
       .bind(
         AI5_AGENT_ID,
         'AI in 5',
-        'https://api.manyfold.ai/api/a2a/agents/agt_agq66pewgf2ovmibamfujrwdqi/rpc',
+        'https://api.manyfold.ai/api/a2a/agents/agt_agrcyibgh52u5fmfao44wz37wm/rpc',
         sealed.ciphertext,
         sealed.iv,
         new Date().toISOString(),
@@ -422,7 +422,7 @@ describe('manyfold-ai-news Narra Gateway', () => {
 
     const fromDb = await resolveAi5A2ACredential(baseEnv);
     expect(fromDb).toEqual({
-      url: 'https://api.manyfold.ai/api/a2a/agents/agt_agq66pewgf2ovmibamfujrwdqi/rpc',
+      url: 'https://api.manyfold.ai/api/a2a/agents/agt_agrcyibgh52u5fmfao44wz37wm/rpc',
       token: 'a2a_sealed_secret_tok',
       label: 'AI in 5',
     });
