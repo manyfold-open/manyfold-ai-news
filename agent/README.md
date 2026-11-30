@@ -1,6 +1,6 @@
 # AI in 5 Narra Agent (`ai5-chat`)
 
-Workspace files for the Manyfold agent `ai5-chat` (`agt_agq66pewgf2ovmibamfujrwdqi`).
+Workspace files for the Manyfold agent `ai5-chat` (`agt_agrcyibgh52u5fmfao44wz37wm`).
 
 ## Files
 
@@ -14,9 +14,9 @@ Workspace files for the Manyfold agent `ai5-chat` (`agt_agq66pewgf2ovmibamfujrwd
 Upload only agent files (`AGENTS.md`, `news.py`, `memory.py`) with `mf`:
 
 ```bash
-mf --profile manyfold --agent-id agt_agq66pewgf2ovmibamfujrwdqi files upload agent/AGENTS.md AGENTS.md
-mf --profile manyfold --agent-id agt_agq66pewgf2ovmibamfujrwdqi files upload agent/news.py news.py
-mf --profile manyfold --agent-id agt_agq66pewgf2ovmibamfujrwdqi files upload agent/memory.py memory.py
+mf --profile manyfold --agent-id agt_agrcyibgh52u5fmfao44wz37wm files upload agent/AGENTS.md AGENTS.md
+mf --profile manyfold --agent-id agt_agrcyibgh52u5fmfao44wz37wm files upload agent/news.py news.py
+mf --profile manyfold --agent-id agt_agrcyibgh52u5fmfao44wz37wm files upload agent/memory.py memory.py
 ```
 
 Do not overwrite `CLAUDE.md` (which includes `@AGENTS.manyfold.md` + `@AGENTS.md`) or `.manyfold-config-delivery`.

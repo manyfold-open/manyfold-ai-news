@@ -113,7 +113,7 @@
     "NARRA_PIPELINE": "v2",
     "NARRA_PIPELINE_ROOMS": "!ttLCzSZsdFiPSEPDyO:matrix.netmind.chat,!IftiIDGVmOgoqhisoa:matrix.netmind.chat",
     "NARRA_PUSH_URL": "https://manyfold-ai-news.netmind-ai.workers.dev",
-    "NARRA_AGENT_ID": "agt_agq66pewgf2ovmibamfujrwdqi",
+    "NARRA_AGENT_ID": "agt_agrcyibgh52u5fmfao44wz37wm",
     "NARRA_MATRIX_ID": "@agent-3add8bb6:matrix.netmind.chat"
   }
   // Secrets (npx wrangler secret put NAME), none needed to deploy:
